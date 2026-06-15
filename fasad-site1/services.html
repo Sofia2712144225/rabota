@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Услуги фасадных работ</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">ФасадПрофи</a>
+
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="services.html">Услуги</a>
+        <a href="blog.html">Статья</a>
+      </nav>
+
+      <button class="btn btn--primary" id="openPopup">Оставить заявку</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Услуги фасадных работ</h1>
+        <p>Комплексные решения для частных домов, коттеджей и зданий коммерческого назначения.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cards">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80" alt="Утепление фасада" />
+            <h3>Утепление фасада</h3>
+            <p>Снижение теплопотерь, защита стен и комфорт в доме круглый год.</p>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=800&q=80" alt="Штукатурка фасада" />
+            <h3>Штукатурка и отделка</h3>
+            <p>Ровная и прочная поверхность с эстетичным внешним видом.</p>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80" alt="Покраска фасада" />
+            <h3>Покраска фасада</h3>
+            <p>Подбор цвета, стойкие материалы и долговечное покрытие.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--gray">
+      <div class="container content">
+        <h2 class="section__title">Что входит в работу</h2>
+        <p>
+          В стандартный комплекс входят осмотр объекта, подготовка поверхности, расчёт материалов, монтаж утеплителя,
+          армирование, штукатурные и декоративные работы, а также финальная уборка.
+        </p>
+        <p>
+          Мы работаем по договору, соблюдаем сроки и предлагаем решения, которые подходят именно под ваш фасад и бюджет.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 ФасадПрофи</p>
+    </div>
+  </footer>
+
+  <div class="popup" id="popup">
+    <div class="popup__content">
+      <button class="popup__close" id="closePopup">×</button>
+      <h2>Оставить заявку</h2>
+      <form class="form">
+        <input type="text" placeholder="Ваше имя" required />
+        <input type="tel" placeholder="Телефон" required />
+        <textarea placeholder="Какая услуга нужна?" rows="4"></textarea>
+        <button type="submit" class="btn btn--primary">Отправить</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

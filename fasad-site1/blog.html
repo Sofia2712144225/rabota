@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Как выбрать фасадные материалы</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">ФасадПрофи</a>
+
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="services.html">Услуги</a>
+        <a href="blog.html">Статья</a>
+      </nav>
+
+      <button class="btn btn--primary" id="openPopup">Оставить заявку</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Как выбрать фасадные материалы</h1>
+        <p>Полезная статья для тех, кто планирует ремонт, утепление или полное обновление фасада.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container content">
+        <h2 class="section__title">На что обратить внимание</h2>
+        <p>
+          При выборе фасадных материалов важно учитывать климат, тип основания, состояние стен и желаемый внешний вид.
+          Для одних объектов подойдёт декоративная штукатурка, для других — утепление с последующей отделкой.
+        </p>
+        <p>
+          Хорошо подобранная система защищает здание от влаги, ветра и перепадов температуры, а также помогает
+          снизить расходы на отопление.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--gray">
+      <div class="container">
+        <h2 class="section__title">Популярные материалы</h2>
+        <div class="cards">
+          <article class="card">
+            <img src="https://metallsantehgroup.ru/images/izoliacionnye_plity_i_rulony_iz_mineralnoy_vaty.jpg" alt="Минвата" />
+            <h3>Минеральная вата</h3>
+            <p>Хорошая теплоизоляция и паропроницаемость.</p>
+          </article>
+
+          <article class="card">
+            <img src="https://avatars.mds.yandex.net/i?id=565a9bc00e7a98d084d34c42fd385f9f5b1f44cf-5252250-images-thumbs&n=13" alt="Штукатурка" />
+            <h3>Декоративная штукатурка</h3>
+            <p>Практичное и эстетичное решение для отделки фасада.</p>
+          </article>
+
+          <article class="card">
+            <img src="https://ir.ozone.ru/s3/multimedia-6/6115242306.jpg" alt="Краска фасадная" />
+            <h3>Фасадная краска</h3>
+            <p>Защищает поверхность и помогает обновить внешний вид здания.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 ФасадПрофи</p>
+    </div>
+  </footer>
+
+  <div class="popup" id="popup">
+    <div class="popup__content">
+      <button class="popup__close" id="closePopup">×</button>
+      <h2>Оставить заявку</h2>
+      <form class="form">
+        <input type="text" placeholder="Ваше имя" required />
+        <input type="tel" placeholder="Телефон" required />
+        <textarea placeholder="Вопрос по материалам" rows="4"></textarea>
+        <button type="submit" class="btn btn--primary">Отправить</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
